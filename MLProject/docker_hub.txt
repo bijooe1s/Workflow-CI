@@ -1,0 +1,2 @@
+Docker Hub Repository: https://hub.docker.com/r/dzikriii2444/heart-disease-mlops
+Docker Pull Command: docker pull dzikriii2444/heart-disease-mlops:latest
