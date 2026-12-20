@@ -14,7 +14,7 @@ flavors:
     sklearn_version: 1.5.2
 mlflow_version: 2.19.0
 model_size_bytes: 2694749
-model_uuid: 1f68425b243c4aac9e8b62d44918eff0
+model_uuid: 00d42f33d52342659de0476370518564
 saved_input_example_info:
   artifact_path: input_example.json
   pandas_orient: split
@@ -39,4 +39,4 @@ signature:
     "name": "age_group_young", "required": true}]'
   outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
   params: null
-utc_time_created: '2026-12-20 13:35:19.962274'
+utc_time_created: '2026-12-20 13:39:07.478249'
