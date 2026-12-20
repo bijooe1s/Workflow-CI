@@ -1,0 +1,42 @@
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.4
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.10.0
+mlflow_version: 2.19.0
+model_size_bytes: 3790928
+model_uuid: a865a5de72c944fca5616248bd7ccc4a
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "age", "required": true}, {"type": "double",
+    "name": "trestbps", "required": true}, {"type": "double", "name": "chol", "required":
+    true}, {"type": "double", "name": "thalach", "required": true}, {"type": "double",
+    "name": "oldpeak", "required": true}, {"type": "long", "name": "sex", "required":
+    true}, {"type": "long", "name": "fbs", "required": true}, {"type": "long", "name":
+    "exang", "required": true}, {"type": "double", "name": "cp_1", "required": true},
+    {"type": "double", "name": "cp_2", "required": true}, {"type": "double", "name":
+    "cp_3", "required": true}, {"type": "double", "name": "cp_4", "required": true},
+    {"type": "double", "name": "restecg_0", "required": true}, {"type": "double",
+    "name": "restecg_1", "required": true}, {"type": "double", "name": "restecg_2",
+    "required": true}, {"type": "double", "name": "slope_1", "required": true}, {"type":
+    "double", "name": "slope_2", "required": true}, {"type": "double", "name": "slope_3",
+    "required": true}, {"type": "double", "name": "age_group_elderly", "required":
+    true}, {"type": "double", "name": "age_group_middle_aged", "required": true},
+    {"type": "double", "name": "age_group_senior", "required": true}, {"type": "double",
+    "name": "age_group_young", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+utc_time_created: '2026-12-20 12:48:10.556706'
