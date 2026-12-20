@@ -69,5 +69,5 @@ jobs:
         run: |
           RUN_ID=$(cat last_run_id.txt)
           IMAGE_NAME="${DOCKERHUB_USERNAME}/heart-disease-mlops:latest"
-          mlflow models build-docker -m "runs:/${RUN_ID}/model" -n "${IMAGE_NAME}"
+          mlflow models build-docker -m "runs:/${RUN_ID}/model" -n "${IMAGE_NAME}" --env-manager local
           docker push "${IMAGE_NAME}"
